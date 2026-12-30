@@ -1,3 +1,13 @@
+# TIFKREATIF
+
+Marketplace jasa kreatif Madura yang mempertemukan penyedia jasa dan calon pelanggan.
+
+**Mulai di sini**
+
+Baca `AGENTS.md` untuk konteks proyek. Gunakan akun uji saat memeriksa alur pencarian jasa dan pemesanan.
+
+---
+
 # TIFKREATIF — Marketplace Jasa Kreatif Madura
 
 > **Temukan Talenta Kreatif Madura.** Fotografer, desainer, videografer, hingga kreator AI dari
